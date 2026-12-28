@@ -100,5 +100,10 @@ $('snd').onclick=()=>{mute=!mute;$('snd').textContent=mute?'Sound off':'Sound on
 for(const [i,part] of [['c1','body'],['c2','wheels']]){const set=c=>{$(i).value=c;$(part).setAttribute('fill',c)};try{const c=localStorage.getItem(i);if(c)set(c)}catch(e){}$(i).oninput=()=>{set($(i).value);try{localStorage.setItem(i,$(i).value)}catch(e){}}}
 for(const i of ['a','b','o'])$(i).onclick=()=>{tab=i;$('q').value='';list()};
 $('find').onclick=()=>{$('q').hidden=!$('q').hidden;if($('q').hidden){$('q').value='';list()}else $('q').focus()};$('q').oninput=list;
-list();
+const home=()=>{on=false;$('play').hidden=true;$('home').hidden=false};
+$('back').onclick=()=>history.state?history.back():home();
+addEventListener('popstate',home);
+$('grid').addEventListener('click',e=>{if(e.target.closest('button')&&!history.state)history.pushState(1,'')});
+$('flip').onclick=()=>{dir=-dir;reset()};
+  list();
 </script>
