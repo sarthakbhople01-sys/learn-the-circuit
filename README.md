@@ -1,6 +1,13 @@
-# learn-the-circuit 
-Learn racing circuit layouts by driving a small car around 2D maps.
+<div align="center">
 
-Play: https://sarthakbhople01-sys.github.io/learn-the-circuit/
+# 🏁 Learn the Circuit
 
-Unofficial fan project. Map data: bacinger/f1-circuits (MIT).
+### Pick a circuit. Drive a lap. Learn its shape.
+
+<img src="learn-the-circuit-banner.png" width="100%" />
+
+**Explore circuits • Drive • Learn • Repeat**
+
+[Play Now](https://sarthakbhople01-sys.github.io/learn-the-circuit/)
+
+</div>
