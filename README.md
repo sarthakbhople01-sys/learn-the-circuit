@@ -4,6 +4,7 @@
 
 ### Pick a circuit. Drive a lap. Learn its shape.
 
+
 <img src="images/learn-the-circuit-banner.png" width="100%" />
 
 **Explore circuits • Drive • Learn • Repeat**
