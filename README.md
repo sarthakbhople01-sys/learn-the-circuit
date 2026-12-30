@@ -9,7 +9,7 @@
 **Explore circuits • Drive • Learn • Repeat**
 
 <a href="https://sarthakbhople01-sys.github.io/learn-the-circuit/">
-  <img src="button.svg" alt="Visit Site" width="180" />
+  <img src="play-now.png" alt="Visit Site" width="180" />
   </a>
 
 
