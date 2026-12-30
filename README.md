@@ -6,7 +6,7 @@
 
 <img src="learn-the-circuit-banner.png" width="100%" />
 
-**Explore circuits • Drive • Learn • Repeat**
+***Explore circuits • Drive • Learn • Repeat***
 
 <a href="https://sarthakbhople01-sys.github.io/learn-the-circuit/">
   <img src="play-now.png" alt="Visit Site" width="180" />
